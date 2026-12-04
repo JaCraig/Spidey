@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="7.0.1"></a>
+## [7.0.1](https://www.github.com/JaCraig/Spidey/releases/tag/v7.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([6e1524d](https://www.github.com/JaCraig/Spidey/commit/6e1524d18b6e7a37baaee14c6a102dcc6b845c5b))
+
+### Other
+
+* Merge pull request #469 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([77e9144](https://www.github.com/JaCraig/Spidey/commit/77e9144874092f7fb18eb350be3fb59ed2e78af6))
+* Change Dependabot workflow trigger to pull_request ([b20f1fb](https://www.github.com/JaCraig/Spidey/commit/b20f1fbfc952c0204eadec77e361d3a4e272a3dc))
+
 <a name="7.0.0"></a>
 ## [7.0.0](https://www.github.com/JaCraig/Spidey/releases/tag/v7.0.0) (2026-11-14)
 
